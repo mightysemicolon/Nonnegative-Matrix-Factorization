@@ -58,3 +58,8 @@ At the end of the notebook the documents are projected to 2D with PCA and t-SNE 
 ## Requirements
 
 numpy, scipy, pandas, scikit-learn, matplotlib
+
+## Authorship
+
+All code in this repository was written by me, Mahan Keramati, without
+the help of AI tools.
