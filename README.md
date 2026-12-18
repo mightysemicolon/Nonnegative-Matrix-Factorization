@@ -41,18 +41,18 @@ Purity and entropy are implemented by hand from the confusion matrix.
 |---|---|---|---|---|---|---|
 | TDT2 top 10 | 0.902 | 0.838 | 0.237 | 0.630 | 0.554 | 0.538 |
 | TDT2 last 10 | 0.947 | 0.824 | 0.233 | 0.681 | 0.538 | 0.532 |
-| Reuters top 10 | 0.879 | 0.680 | 0.411 | 0.563 | 0.462 | 0.691 |
-| Reuters top 20 | 0.911 | 0.609 | 0.418 | 0.674 | 0.373 | 0.651 |
+| Reuters top 10 | 0.886 | 0.711 | 0.396 | 0.585 | 0.458 | 0.700 |
+| Reuters top 20 | 0.901 | 0.573 | 0.452 | 0.681 | 0.393 | 0.628 |
 
-NMF is clearly better than k-means on all four subsets and on all three measures. Reuters is harder than TDT2 for both methods.
+NMF is clearly better than k-means on all four subsets and on all three measures. Reuters is harder than TDT2 for both methods, with lower purity and higher entropy.
 
-The Reuters subsets are sampled randomly, so these numbers change a little from run to run.
+The Reuters subsets are sampled randomly, so these numbers change a little from run to run. The table shows the run saved in the notebook.
 
 At the end of the notebook the documents are projected to 2D with PCA and t-SNE and colored by the predicted cluster, for both methods.
 
 ## Files
 
-- `Project-6.ipynb` : the notebook
+- `NMF.ipynb` : the notebook
 - `TDT2.mat`, `Reuters21578.mat` : the datasets
 
 ## Requirements
